@@ -203,14 +203,15 @@ Handy supports command-line parameters on all platforms for integration with scr
 
 **Implementation:** `cli.rs` (definitions), `main.rs` (parsing), `lib.rs` (applying), `signal_handle.rs` (shared logic)
 
-| Flag                     | Description                                                                             |
-| ------------------------ | --------------------------------------------------------------------------------------- |
-| `--toggle-transcription` | Toggle recording on/off; starts it if Handy isn't running                               |
-| `--toggle-post-process`  | Toggle recording with post-processing on/off                                            |
-| `--cancel`               | Cancel the current operation on a running instance                                      |
-| `--start-hidden`         | Launch without showing the main window (honored even with `--no-tray`)                  |
-| `--no-tray`              | Launch without system tray (closing the window quits; on macOS Handy stays in the Dock) |
-| `--debug`                | Enable debug mode with verbose (Trace) logging                                          |
+| Flag                                         | Description                                                                             |
+| -------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `--toggle-transcription`                     | Toggle recording on/off; starts it if Handy isn't running                               |
+| `--toggle-post-process`                      | Toggle recording with post-processing on/off                                            |
+| `--toggle-transcription-without-translation` | Toggle recording that skips Translate to English                                        |
+| `--cancel`                                   | Cancel the current operation on a running instance                                      |
+| `--start-hidden`                             | Launch without showing the main window (honored even with `--no-tray`)                  |
+| `--no-tray`                                  | Launch without system tray (closing the window quits; on macOS Handy stays in the Dock) |
+| `--debug`                                    | Enable debug mode with verbose (Trace) logging                                          |
 
 **Key design decisions:**
 

@@ -918,6 +918,15 @@ pub fn run(cli_args: CliArgs) {
                 signal_handle::send_transcription_input(app, "transcribe", "CLI");
             } else if args.iter().any(|a| a == "--toggle-post-process") {
                 signal_handle::send_transcription_input(app, "transcribe_with_post_process", "CLI");
+            } else if args
+                .iter()
+                .any(|a| a == "--toggle-transcription-without-translation")
+            {
+                signal_handle::send_transcription_input(
+                    app,
+                    "transcribe_without_translation",
+                    "CLI",
+                );
             } else if args.iter().any(|a| a == "--cancel") {
                 crate::utils::cancel_current_operation(app);
             } else {
@@ -1149,6 +1158,12 @@ pub fn run(cli_args: CliArgs) {
                 signal_handle::send_transcription_input(
                     &app_handle,
                     "transcribe_with_post_process",
+                    "CLI",
+                );
+            } else if cli_args.toggle_transcription_without_translation {
+                signal_handle::send_transcription_input(
+                    &app_handle,
+                    "transcribe_without_translation",
                     "CLI",
                 );
             }

@@ -22,6 +22,12 @@ pub struct CliArgs {
     #[arg(long)]
     pub toggle_post_process: bool,
 
+    /// Toggle transcription without translation on/off, keeping the spoken
+    /// language even with "Translate to English" on (sent to the running
+    /// instance, or starts recording once Handy has launched)
+    #[arg(long)]
+    pub toggle_transcription_without_translation: bool,
+
     /// Cancel the current operation (sent to the running instance; does
     /// nothing if Handy isn't running yet)
     #[arg(long)]

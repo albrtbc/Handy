@@ -348,6 +348,10 @@
           "transcribe_with_post_process": {
             "name": "Utófeldolgozás billentyűparancsa",
             "description": "Opcionális: külön billentyűparancs, amely az átiratra mindig AI-alapú utófeldolgozást alkalmaz."
+          },
+          "transcribe_without_translation": {
+            "name": "Fordítás nélküli átírás billentyűparancsa",
+            "description": "Opcionális: külön billentyűparancs, amely megtartja az elmondott nyelvet, és az adott felvételnél kihagyja a „Fordítás angolra” funkciót."
           }
         },
         "errors": {
